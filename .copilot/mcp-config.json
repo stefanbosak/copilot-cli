@@ -11,57 +11,73 @@
       }
     },
     "ms-learn": {
-      "type": "http",
-      "url": "https://learn.microsoft.com/api/mcp"
-    },
-    "sequentialthinking": {
       "tools": [
         "*"
       ],
-      "type": "local",
-      "command": "docker",
-      "args": [
-        "run",
-        "--quiet",
-        "--rm",
-        "--cpus=2",
-        "--memory=256M",
-        "-i",
-        "--network=host",
-        "docker.io/mcp/sequentialthinking"
-      ]
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
     },
     "fetch": {
       "tools": [
         "*"
       ],
-      "type": "local",
+      "type": "stdio",
       "command": "docker",
       "args": [
         "run",
         "--rm",
         "--quiet",
         "--pull=always",
+        "--name=fetch-mcp",
         "--cpus=2",
         "--memory=256M",
+        "--memory-swap=256M",
+        "--memory-reservation=16M",
+        "--pids-limit=200",
         "-i",
         "--network=host",
         "dhi.io/fetch-mcp"
+      ]
+    },
+    "sequentialthinking": {
+      "tools": [
+        "*"
+      ],
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "--quiet",
+        "--quiet",
+        "--name=sequentialthinking-mcp",
+        "--cpus=8",
+        "--memory=2G",
+        "--memory-swap=2G",
+        "--memory-reservation=16M",
+        "--pids-limit=200",
+        "-i",
+        "--network=host",
+        "docker.io/mcp/sequentialthinking"
       ]
     },
     "time": {
       "tools": [
         "*"
       ],
-      "type": "local",
+      "type": "stdio",
       "command": "docker",
       "args": [
         "run",
-        "--quiet",
         "--rm",
+        "--quiet",
         "--pull=always",
+        "--name=time-mcp",
         "--cpus=2",
         "--memory=256M",
+        "--memory-swap=256M",
+        "--memory-reservation=16M",
+        "--pids-limit=200",
         "-i",
         "--network=host",
         "-e",
