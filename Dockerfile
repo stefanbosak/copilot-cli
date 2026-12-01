@@ -55,7 +55,8 @@ RUN apt-get update \
   && apt-get clean \
   && apt-get autoremove -y \
   && rm -rf /var/lib/apt/lists/* \
-  && update-alternatives --set pager /usr/bin/less
+  && update-alternatives --set pager /usr/bin/less \
+  && sed -i 's/ID=.*/ID=debian/' /etc/os-release
 
 COPY "./tools.yaml" "/usr/local/bin/tools.yaml"
 
