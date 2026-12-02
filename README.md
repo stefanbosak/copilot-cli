@@ -17,9 +17,9 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **GitHub Copilot CLI** | [`1.0.119-0`](https://github.com/github/copilot-cli/releases/tag/v1.0.119-0) |
+| **GitHub Copilot CLI** | [`1.0.119-1`](https://github.com/github/copilot-cli/releases/tag/v1.0.119-1) |
 
-> 🔄 Last updated: 2026-12-01T23:28:52Z · [Build #351](https://github.com/stefanbosak/copilot-cli/actions/runs/46769605160)
+> 🔄 Last updated: 2026-12-02T01:40:52Z · [Build #352](https://github.com/stefanbosak/copilot-cli/actions/runs/46788632688)
 <!-- VERSION_INFO_END -->
 
 ---
