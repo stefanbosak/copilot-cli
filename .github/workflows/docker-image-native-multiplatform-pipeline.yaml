@@ -18,7 +18,7 @@ on:
         description: 'COPILOT_CLI_VERSION'
         required: false
         type: string
-        default: '1.0.120'
+        default: '1.0.121-0'
       CONTAINER_TAG:
         description: 'CONTAINER_TAG (text)'
         required: false
